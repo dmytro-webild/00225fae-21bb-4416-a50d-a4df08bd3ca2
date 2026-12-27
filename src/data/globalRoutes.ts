@@ -85,8 +85,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 4 hrs",
         description:
           "Explore seasonal produce stalls, knife workshops, and intimate counter-seating traditions with a focus on regional flavors.",
-        imageSrc: "photo://tokyo lantern alley traditional dining evening",
-        imageAlt: "Evening lantern-lit narrow dining lane in Tokyo",
+        imageSrc: "https://img.b2bpic.net/free-photo/urban-landscape-night-with-city-lights_23-2149836967.jpg",
+        imageAlt: "Urban landscape at night with city lights",
         mediaKind: "concept-photo",
       },
       {
@@ -97,8 +97,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "5–6 days",
         description:
           "A multi-day concept pairing rail journeys between Tokyo's design quarters and Kyoto's classical gardens and craft districts.",
-        imageSrc: "photo://mount fuji view traditional pagoda japan morning",
-        imageAlt: "Scenic morning view of a traditional pagoda toward distant peaks in Japan",
+        imageSrc: "https://img.b2bpic.net/free-photo/beautiful-architecture-kiyomizu-dera-temple-kyoto-japan_1232-2252.jpg",
+        imageAlt: "Beautiful Architecture in Kiyomizu-dera Temple Kyoto, Japan",
         mediaKind: "concept-photo",
       },
     ],
@@ -137,8 +137,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 3.5 hrs",
         description:
           "Discover heirloom herbs, wood-fired street kitchens, and traditional slow-dripped coffee houses tucked in shaded lanes.",
-        imageSrc: "photo://vietnam hanoi traditional coffee street market morning",
-        imageAlt: "Morning coffee and fresh market scene in Hanoi Vietnam",
+        imageSrc: "https://img.b2bpic.net/free-photo/street-market-sunset_23-2151530043.jpg",
+        imageAlt: "Street market at sunset",
         mediaKind: "concept-photo",
       },
       {
@@ -149,8 +149,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 6–7 hrs",
         description:
           "Combine limestone sanctuary caves, sweeping coastal overlooks, and artisan stone-carving hamlets along the Da Nang peninsula.",
-        imageSrc: "photo://da nang vietnam coastline hills aerial golden hour",
-        imageAlt: "Coastal hills and calm sea around Da Nang Vietnam at golden hour",
+        imageSrc: "https://img.b2bpic.net/free-photo/view-famous-palombaggia-beach-sunrise_268835-3745.jpg",
+        imageAlt: "View of famous Palombaggia beach at sunrise",
         mediaKind: "concept-photo",
       },
     ],
@@ -189,8 +189,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 6–7 hrs",
         description:
           "Explore historic madrasas, brassworking quarters, and panoramic terrace viewpoints framing one of the world's oldest walled cities.",
-        imageSrc: "photo://fez morocco historic architecture courtyard arches",
-        imageAlt: "Carved arches and sunlit courtyard architecture in Fez Morocco",
+        imageSrc: "https://img.b2bpic.net/free-photo/old-mosque-cairo-egypt_181624-16236.jpg",
+        imageAlt: "Old mosque in Cairo Egypt",
         mediaKind: "concept-photo",
       },
       {
@@ -201,7 +201,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "6–7 days",
         description:
           "A multi-day concept connecting Marrakech's warm ochre skyline, high mountain passes, spice kitchens, and the historic core of Fez.",
-        imageSrc: "photo://atlas mountains morocco terracotta village sunset",
+        imageSrc: "https://img.b2bpic.net/free-photo/beautiful-canyon-landscape_23-2150724951.jpg",
         imageAlt: "Terracotta village tucked in Morocco's Atlas mountain foothills at sunset",
         mediaKind: "concept-photo",
       },
@@ -215,8 +215,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     regionLabel: "Europe",
     summary:
       "Classical sightseeing, Renaissance craft studios, and slow regional dining concepts connecting Rome and Florence.",
-    coverImageSrc: "photo://florence italy terracotta rooftops dome golden hour",
-    coverImageAlt: "Terracotta rooftops and cathedral dome across Florence Italy at golden hour",
+    coverImageSrc: "https://img.b2bpic.net/free-photo/white-buildings-with-red-roofs-sunlight_181624-5655.jpg",
+    coverImageAlt: "White buildings with red roofs under sunlight",
     coverMediaKind: "concept-photo",
     concepts: [
       {
@@ -227,8 +227,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 6 hrs",
         description:
           "Trace Roman strata from classical forums to quiet Renaissance cloisters, framed with neighborhood espresso stops along the way.",
-        imageSrc: "photo://rome italy historic street stone arch warm sunlight",
-        imageAlt: "Quiet historic cobblestone street and stone arch in Rome Italy",
+        imageSrc: "https://img.b2bpic.net/free-photo/pompeii-ruins_181624-46731.jpg",
+        imageAlt: "Pompeii Ruins",
         mediaKind: "concept-photo",
       },
       {
@@ -239,8 +239,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 4–5 hrs",
         description:
           "Visit traditional leather and paperbinders across the Arno before gathering over seasonal Tuscan olive oils and market dishes.",
-        imageSrc: "photo://tuscany florence market olive oil artisan bread table",
-        imageAlt: "Seasonal Tuscan olive oil and rustic bread table in Florence",
+        imageSrc: "https://img.b2bpic.net/free-photo/top-view-assortment-bread-olives_23-2148364468.jpg",
+        imageAlt: "Top view assortment of bread and olives",
         mediaKind: "concept-photo",
       },
       {
@@ -251,8 +251,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "5–7 days",
         description:
           "An editorial rail itinerary blending Rome's monumental history, Umbrian or Tuscan hillside stops, and Florence's artistic legacy.",
-        imageSrc: "photo://florence italy terracotta rooftops dome golden hour",
-        imageAlt: "Terracotta rooftops and cathedral dome across Florence Italy at golden hour",
+        imageSrc: "https://img.b2bpic.net/free-photo/beautiful-landscape-panorama-historical-view-florence-from-piazzale-michelangelo-point-morning-time_231208-7678.jpg",
+        imageAlt: "Beautiful landscape above, panorama on historical view of the Florence from Piazzale Michelangelo point. Morning time.",
         mediaKind: "concept-photo",
       },
     ],
@@ -265,8 +265,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     regionLabel: "Central America & Mexico",
     summary:
       "Prospective routes balancing metropolitan culinary craft, modernist architecture, cenote landscapes, and Maya heritage sites.",
-    coverImageSrc: "photo://mexico city historic courtyard architecture warm light",
-    coverImageAlt: "Historic courtyard facade illuminated by warm light in Mexico City",
+    coverImageSrc: "https://img.b2bpic.net/free-photo/venice-house-italian-colorful-narrow_1203-4961.jpg",
+    coverImageAlt: "venice house italian colorful narrow",
     coverMediaKind: "concept-photo",
     concepts: [
       {
@@ -277,8 +277,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 4–5 hrs",
         description:
           "Explore vibrant produce markets, heirloom corn kitchens, and tree-lined boulevards in Roma and Condesa at a relaxed pace.",
-        imageSrc: "photo://mexico city colorful artisan market culinary heritage",
-        imageAlt: "Traditional market ingredients and artisan pottery in Mexico City",
+        imageSrc: "https://img.b2bpic.net/free-photo/hot-pepper-garlic-market_1398-4164.jpg",
+        imageAlt: "Hot pepper and garlic at market",
         mediaKind: "concept-photo",
       },
       {
@@ -289,8 +289,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 7–8 hrs",
         description:
           "Pair serene early visits to ancient stone ruins with crystalline sinkhole springs and colonial hacienda architecture.",
-        imageSrc: "photo://yucatan mexico turquoise cenote sunlight jungle",
-        imageAlt: "Sunlight streaming into a turquoise cenote surrounded by Yucatán greenery",
+        imageSrc: "https://img.b2bpic.net/free-photo/paradisiacal-landscape-with-ocean_23-2151899024.jpg",
+        imageAlt: "Paradisiacal landscape with ocean",
         mediaKind: "concept-photo",
       },
       {
@@ -301,8 +301,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "6–8 days",
         description:
           "A dual-region concept linking museum districts and culinary studios in the capital with colonial Mérida and Yucatán ecosystems.",
-        imageSrc: "photo://yucatan mexico colonial pastel street architecture",
-        imageAlt: "Warm pastel colonial street scene in the Yucatán peninsula",
+        imageSrc: "https://img.b2bpic.net/free-photo/view-colorful-mexican-urban-architecture_23-2149749959.jpg",
+        imageAlt: "View of colorful mexican urban architecture",
         mediaKind: "concept-photo",
       },
     ],
@@ -315,8 +315,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     regionLabel: "Caribbean",
     summary:
       "Island concepts blending centuries-old pastel fortifications, coastal culinary traditions, and lush cloud-forest hiking trails.",
-    coverImageSrc: "photo://old san juan puerto rico colorful colonial street",
-    coverImageAlt: "Pastel colonial facades lining a cobblestone lane in Old San Juan Puerto Rico",
+    coverImageSrc: "https://img.b2bpic.net/free-photo/colourful-traditional-mexican-house_23-2151769216.jpg",
+    coverImageAlt: "Colourful traditional mexican house",
     coverMediaKind: "concept-photo",
     concepts: [
       {
@@ -327,8 +327,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 3.5 hrs",
         description:
           "Wander blue cobblestone alleys, historic sea-facing forts, and courtyard cafés showcasing five centuries of island architecture.",
-        imageSrc: "photo://old san juan puerto rico colorful colonial street",
-        imageAlt: "Pastel colonial facades lining a cobblestone lane in Old San Juan Puerto Rico",
+        imageSrc: "https://img.b2bpic.net/free-photo/old-street-philadelphia_268835-4935.jpg",
+        imageAlt: "Old street in Philadelphia",
         mediaKind: "concept-photo",
       },
       {
@@ -339,8 +339,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 5–6 hrs",
         description:
           "Guided botanical walks beneath towering bamboo and tree ferns leading to mountain observation towers and natural pools.",
-        imageSrc: "photo://el yunque rainforest waterfall lush green puerto rico",
-        imageAlt: "Lush rainforest canopy and waterfall in El Yunque Puerto Rico",
+        imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-waterfall-lake-by-grass-covered-cliffs_181624-8400.jpg",
+        imageAlt: "Vertical shot of the waterfall and the lake by the grass covered cliffs",
         mediaKind: "concept-photo",
       },
       {
@@ -351,8 +351,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 6 hrs",
         description:
           "Connect small-lot island coffee tastings with open-air seaside dining focused on plantains, heritage spices, and fresh catch.",
-        imageSrc: "photo://puerto rico coastline turquoise water palm trees",
-        imageAlt: "Palm-lined coastline overlooking clear Caribbean waters in Puerto Rico",
+        imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-curved-palm-tree-beach_181624-21895.jpg",
+        imageAlt: "Vertical shot of a curved palm tree at the beach",
         mediaKind: "concept-photo",
       },
     ],
@@ -365,7 +365,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     regionLabel: "Europe",
     summary:
       "Proposed cultural programs spanning royal boulevards, modernist architecture, evening tapas traditions, and Mediterranean coast.",
-    coverImageSrc: "photo://barcelona spain gothic quarter warm sunlight architecture",
+    coverImageSrc: "https://img.b2bpic.net/free-photo/street-view-medieval-girona_1398-3478.jpg",
     coverImageAlt: "Historic sunlit stone architecture in Barcelona's old quarter",
     coverMediaKind: "concept-photo",
     concepts: [
@@ -377,8 +377,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 4 hrs",
         description:
           "Explore historic plazas, grand gallery avenues, and century-old taverns preserving Castilian hospitality and regional vintages.",
-        imageSrc: "photo://madrid spain historic plaza grand architecture sunset",
-        imageAlt: "Warm sunset over historic grand architecture and plaza in Madrid",
+        imageSrc: "https://img.b2bpic.net/free-photo/view-pamplona-with-arga-river_1398-3269.jpg",
+        imageAlt: "View of Pamplona with Arga river",
         mediaKind: "concept-photo",
       },
       {
@@ -389,7 +389,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 6 hrs",
         description:
           "Contrast intricate stone courtyards of the Gothic Quarter with sunlit tilework, rooftop vistas, and expressive Catalan modernism.",
-        imageSrc: "photo://barcelona spain gothic quarter warm sunlight architecture",
+        imageSrc: "https://img.b2bpic.net/free-photo/medieval-church-la-seu-d-urgell_1398-4430.jpg",
         imageAlt: "Historic sunlit stone architecture in Barcelona's old quarter",
         mediaKind: "concept-photo",
       },
@@ -401,8 +401,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "5–6 days",
         description:
           "Link Spain's artistic capital with coastal Barcelona through high-speed rail, neighborhood markets, and private design walks.",
-        imageSrc: "photo://spain tapas table artisan ceramic wine evening",
-        imageAlt: "Artisanal Spanish tapas and local wine arranged on a warm table",
+        imageSrc: "https://img.b2bpic.net/free-photo/gourmet-table_23-2147985309.jpg",
+        imageAlt: "Gourmet table",
         mediaKind: "concept-photo",
       },
     ],
@@ -415,8 +415,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     regionLabel: "Central America & Mexico",
     summary:
       "Nature-forward itinerary concepts spanning volcanic cloud valleys, geothermal springs, dry coastal forests, and Pacific coves.",
-    coverImageSrc: "photo://la fortuna volcano rainforest mist costa rica",
-    coverImageAlt: "Volcanic peak framed by lush rainforest mist in La Fortuna Costa Rica",
+    coverImageSrc: "https://img.b2bpic.net/free-photo/mountainous-landscape-with-volcano_1150-18284.jpg",
+    coverImageAlt: "Mountainous landscape with a volcano",
     coverMediaKind: "concept-photo",
     concepts: [
       {
@@ -427,8 +427,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 6–7 hrs",
         description:
           "Walk hanging bridges through rich biodiverse canopy and unwind near mineral-rich thermal streams surrounded by rainforest.",
-        imageSrc: "photo://la fortuna volcano rainforest mist costa rica",
-        imageAlt: "Volcanic peak framed by lush rainforest mist in La Fortuna Costa Rica",
+        imageSrc: "https://img.b2bpic.net/free-photo/asian-woman-enjoying-outdoor-trip_53876-13361.jpg",
+        imageAlt: "Asian woman enjoying an outdoor trip",
         mediaKind: "concept-photo",
       },
       {
@@ -439,8 +439,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 5–6 hrs",
         description:
           "Discover quiet volcanic-sand bays, coastal wildlife corridors, and slow sunset sailing concepts along the Papagayo shoreline.",
-        imageSrc: "photo://guanacaste costa rica calm ocean bay sunset cliffs",
-        imageAlt: "Calm Pacific bay and coastal cliffs in Guanacaste Costa Rica at sunset",
+        imageSrc: "https://img.b2bpic.net/free-photo/wide-angle-shot-island-cliffs-surrounded-by-water-sunset_181624-20133.jpg",
+        imageAlt: "Wide angle shot of an island of cliffs surrounded by the water during sunset",
         mediaKind: "concept-photo",
       },
       {
@@ -451,8 +451,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "5–7 days",
         description:
           "A multi-day concept blending coffee-farm valleys, waterfall excursions around La Fortuna, and restorative coastal stays in Guanacaste.",
-        imageSrc: "photo://costa rica tropical waterfall river lush jungle",
-        imageAlt: "Clear tropical waterfall and emerald river in Costa Rica",
+        imageSrc: "https://img.b2bpic.net/free-photo/waterfall-coming-through-forest-surrounded-by-trees_181624-24077.jpg",
+        imageAlt: "Waterfall coming through the forest surrounded by trees",
         mediaKind: "concept-photo",
       },
     ],
@@ -465,8 +465,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     regionLabel: "Asia",
     summary:
       "Canal-side temple discovery, night-market culinary craft, and Andaman limestone seascape concepts across Bangkok and Phuket.",
-    coverImageSrc: "photo://bangkok thailand gilded temple river sunrise",
-    coverImageAlt: "Gilded spires of a riverside temple in Bangkok Thailand at sunrise",
+    coverImageSrc: "https://img.b2bpic.net/free-photo/wat-phra-that-hariphunchai-temple-lamphun-thailand_335224-853.jpg",
+    coverImageAlt: "Wat Phra That Hariphunchai temple in Lamphun, Thailand.",
     coverMediaKind: "concept-photo",
     concepts: [
       {
@@ -477,8 +477,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 4–5 hrs",
         description:
           "Glide by longtail craft past teakwood houses, flower markets, and ornate riverside sanctuaries waking in early light.",
-        imageSrc: "photo://bangkok thailand gilded temple river sunrise",
-        imageAlt: "Gilded spires of a riverside temple in Bangkok Thailand at sunrise",
+        imageSrc: "https://img.b2bpic.net/free-photo/wat-arun-pagoda-landmark-bangkok-thailand_138670-107.jpg",
+        imageAlt: "Wat arun pagoda landmark of bangkok thailand",
         mediaKind: "concept-photo",
       },
       {
@@ -489,8 +489,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Half day · 4 hrs",
         description:
           "Trace aromatic curries, palm sugars, and wok-seared market staples through family-run neighborhood storefronts.",
-        imageSrc: "photo://thailand spice market herbs bowls warm lighting",
-        imageAlt: "Fresh herbs, spices, and market ingredients in Thailand",
+        imageSrc: "https://img.b2bpic.net/free-photo/high-angle-transparent-bowls-with-spices_23-2148583649.jpg",
+        imageAlt: "High angle transparent bowls with spices",
         mediaKind: "concept-photo",
       },
       {
@@ -501,8 +501,8 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         duration: "Full day · 7 hrs",
         description:
           "Combine pastel historic shophouses in Old Phuket Town with quiet boat excursions toward towering emerald sea cliffs.",
-        imageSrc: "photo://phuket thailand limestone cliffs emerald water boat",
-        imageAlt: "Traditional wooden boat drifting past limestone sea cliffs near Phuket",
+        imageSrc: "https://img.b2bpic.net/free-photo/beautiful-coastal-landscape_23-2151757459.jpg",
+        imageAlt: "Beautiful coastal landscape",
         mediaKind: "concept-photo",
       },
     ],
