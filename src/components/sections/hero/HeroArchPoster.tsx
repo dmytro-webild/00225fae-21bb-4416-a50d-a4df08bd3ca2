@@ -40,12 +40,12 @@ const FlowerMark = ({ className }: { className?: string }) => (
 const HeroArchPoster = ({
   title = "Villa Solenne",
   script = "Sitges",
-  labelLeft = "A place",
-  labelRight = "to return to",
+  labelLeft = "A sanctuary",
+  labelRight = "for the discerning traveler",
   marquee = ["By day", "By night"],
   imageSrc = "https://images.pexels.com/photos/35495060/pexels-photo-35495060.jpeg?auto=compress&cs=tinysrgb&w=1920",
   imageAlt = "",
-  cta = { text: "Book a stay", href: "#contact" },
+  cta = { text: "Inquire about availability", href: "#contact" },
   intro = true,
   introDelay = 0,
 }: HeroArchPosterProps) => {

@@ -32,11 +32,11 @@ type ContactPlumFormProps = {
 };
 
 const ContactPlumForm = ({
-  title = "Get in touch",
+  title = "Inquire About Our Signature Journeys",
   script = "hello",
-  options = ["A booking", "An event", "Something else"],
+  options = ["A Curated Travel Experience", "A Bespoke Event", "Other Inquiries"],
   labels,
-  submitText = "Send",
+  submitText = "Submit Inquiry",
   imageSrc,
   imageAlt = "",
   details = [],
@@ -74,7 +74,7 @@ const ContactPlumForm = ({
                 <input type="hidden" name="destination" value={selectedDestination} />
                 <div className="min-w-0">
                   <p className="text-[0.6875rem] font-semibold uppercase tracking-[var(--label-tracking)] text-secondary-foreground/70">
-                    Destination of Interest
+                    Preferred Destination
                   </p>
                   <p className="mt-0.5 truncate text-[length:var(--text-small)] font-medium text-secondary-foreground">
                     {selectedDestination}
@@ -84,7 +84,7 @@ const ContactPlumForm = ({
                   <button
                     type="button"
                     onClick={onClearDestination}
-                    aria-label="Clear selected destination"
+                    aria-label="Clear Selection"
                     className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full border border-secondary-foreground/30 text-secondary-foreground transition-colors duration-200 hover:border-secondary-foreground"
                   >
                     <X className="size-3.5" aria-hidden="true" />
@@ -128,7 +128,7 @@ const ContactPlumForm = ({
                 </p>
               </div>
               <p className="text-[0.8125rem] leading-[1.55] text-secondary-foreground/70">
-                Submitting an inquiry initiates a prospective trade conversation with Central Video Development LLC and does not create a booking or contract. Review our{" "}
+                Submitting an inquiry initiates a prospective trade conversation with Central Video Development LLC and does not create a booking or contract. Please note that availability is subject to confirmation. Review our{" "}
                 <Link to="/privacy-policy" className="underline underline-offset-4 transition-opacity duration-200 hover:opacity-70">
                   Privacy Policy
                 </Link>

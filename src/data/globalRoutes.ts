@@ -58,7 +58,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "asia",
     regionLabel: "Asia",
     summary:
-      "Proposed private routes uniting quiet temple precincts, craft ateliers, and contemporary neighborhood culture across Kyoto and Tokyo.",
+      "Signature Journeys uniting quiet temple precincts, craft ateliers, and contemporary neighborhood culture across Kyoto and Tokyo.",
     coverImageSrc:
       "https://storage.googleapis.com/webild/users/user_3N1Z5N1rbH71PlI8fFvzA8ZRHAT/site/67273f3b-1c74-4920-9943-a10bfc6b44fe.webp",
     coverImageAlt: "AI illustration of a traditional Kyoto street with wooden townhouses",
@@ -96,7 +96,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "5–6 days",
         description:
-          "A multi-day concept pairing rail journeys between Tokyo's design quarters and Kyoto's classical gardens and craft districts.",
+          "A multi-day Curated Travel Experience pairing rail journeys between Tokyo's design quarters and Kyoto's classical gardens and craft districts.",
         imageSrc: "https://img.b2bpic.net/free-photo/beautiful-architecture-kiyomizu-dera-temple-kyoto-japan_1232-2252.jpg",
         imageAlt: "Beautiful Architecture in Kiyomizu-dera Temple Kyoto, Japan",
         mediaKind: "concept-photo",
@@ -110,7 +110,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "asia",
     regionLabel: "Asia",
     summary:
-      "Concept itineraries tracing lakeside old quarters, central coastal highlands, and regional culinary heritage from Hanoi to Da Nang.",
+      "Curated Travel Experiences tracing lakeside old quarters, central coastal highlands, and regional culinary heritage from Hanoi to Da Nang.",
     coverImageSrc:
       "https://storage.googleapis.com/webild/users/user_3N1Z5N1rbH71PlI8fFvzA8ZRHAT/site/3278163e-6cbe-40c5-8404-f16cce646175.webp",
     coverImageAlt: "AI illustration of Hanoi's Hoan Kiem Lake and iconic red bridge",
@@ -162,7 +162,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "north-africa",
     regionLabel: "North Africa",
     summary:
-      "Illustrative imperial city routes weaving together historic medinas, courtyard riads, artisan guilds, and desert-edge landscapes.",
+      "Illustrative Signature Journeys weaving together historic medinas, courtyard riads, artisan guilds, and desert-edge landscapes.",
     coverImageSrc:
       "https://storage.googleapis.com/webild/users/user_3N1Z5N1rbH71PlI8fFvzA8ZRHAT/site/e3f45d3c-2b05-43d9-8430-55e24ff94b5b.webp",
     coverImageAlt: "AI illustration of a traditional Marrakech medina lane",
@@ -200,7 +200,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "6–7 days",
         description:
-          "A multi-day concept connecting Marrakech's warm ochre skyline, high mountain passes, spice kitchens, and the historic core of Fez.",
+          "A multi-day Curated Travel Experience connecting Marrakech's warm ochre skyline, high mountain passes, spice kitchens, and the historic core of Fez.",
         imageSrc: "https://img.b2bpic.net/free-photo/beautiful-canyon-landscape_23-2150724951.jpg",
         imageAlt: "Terracotta village tucked in Morocco's Atlas mountain foothills at sunset",
         mediaKind: "concept-photo",
@@ -214,7 +214,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "europe",
     regionLabel: "Europe",
     summary:
-      "Classical sightseeing, Renaissance craft studios, and slow regional dining concepts connecting Rome and Florence.",
+      "Classical sightseeing, Renaissance craft studios, and slow regional dining Curated Travel Experiences connecting Rome and Florence.",
     coverImageSrc: "https://img.b2bpic.net/free-photo/white-buildings-with-red-roofs-sunlight_181624-5655.jpg",
     coverImageAlt: "White buildings with red roofs under sunlight",
     coverMediaKind: "concept-photo",
@@ -250,7 +250,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "5–7 days",
         description:
-          "An editorial rail itinerary blending Rome's monumental history, Umbrian or Tuscan hillside stops, and Florence's artistic legacy.",
+          "An editorial rail Signature Journey blending Rome's monumental history, Umbrian or Tuscan hillside stops, and Florence's artistic legacy.",
         imageSrc: "https://img.b2bpic.net/free-photo/beautiful-landscape-panorama-historical-view-florence-from-piazzale-michelangelo-point-morning-time_231208-7678.jpg",
         imageAlt: "Beautiful landscape above, panorama on historical view of the Florence from Piazzale Michelangelo point. Morning time.",
         mediaKind: "concept-photo",
@@ -264,7 +264,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "central-america-mexico",
     regionLabel: "Central America & Mexico",
     summary:
-      "Prospective routes balancing metropolitan culinary craft, modernist architecture, cenote landscapes, and Maya heritage sites.",
+      "Prospective Signature Journeys balancing metropolitan culinary craft, modernist architecture, cenote landscapes, and Maya heritage sites.",
     coverImageSrc: "https://img.b2bpic.net/free-photo/venice-house-italian-colorful-narrow_1203-4961.jpg",
     coverImageAlt: "venice house italian colorful narrow",
     coverMediaKind: "concept-photo",
@@ -300,7 +300,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "6–8 days",
         description:
-          "A dual-region concept linking museum districts and culinary studios in the capital with colonial Mérida and Yucatán ecosystems.",
+          "A dual-region Curated Travel Experience linking museum districts and culinary studios in the capital with colonial Mérida and Yucatán ecosystems.",
         imageSrc: "https://img.b2bpic.net/free-photo/view-colorful-mexican-urban-architecture_23-2149749959.jpg",
         imageAlt: "View of colorful mexican urban architecture",
         mediaKind: "concept-photo",
@@ -314,7 +314,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "caribbean",
     regionLabel: "Caribbean",
     summary:
-      "Island concepts blending centuries-old pastel fortifications, coastal culinary traditions, and lush cloud-forest hiking trails.",
+      "Island Curated Travel Experiences blending centuries-old pastel fortifications, coastal culinary traditions, and lush cloud-forest hiking trails.",
     coverImageSrc: "https://img.b2bpic.net/free-photo/colourful-traditional-mexican-house_23-2151769216.jpg",
     coverImageAlt: "Colourful traditional mexican house",
     coverMediaKind: "concept-photo",
@@ -364,7 +364,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "europe",
     regionLabel: "Europe",
     summary:
-      "Proposed cultural programs spanning royal boulevards, modernist architecture, evening tapas traditions, and Mediterranean coast.",
+      "Signature cultural programs spanning royal boulevards, modernist architecture, evening tapas traditions, and Mediterranean coast.",
     coverImageSrc: "https://img.b2bpic.net/free-photo/street-view-medieval-girona_1398-3478.jpg",
     coverImageAlt: "Historic sunlit stone architecture in Barcelona's old quarter",
     coverMediaKind: "concept-photo",
@@ -414,7 +414,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "central-america-mexico",
     regionLabel: "Central America & Mexico",
     summary:
-      "Nature-forward itinerary concepts spanning volcanic cloud valleys, geothermal springs, dry coastal forests, and Pacific coves.",
+      "Nature-forward Curated Travel Experiences spanning volcanic cloud valleys, geothermal springs, dry coastal forests, and Pacific coves.",
     coverImageSrc: "https://img.b2bpic.net/free-photo/mountainous-landscape-with-volcano_1150-18284.jpg",
     coverImageAlt: "Mountainous landscape with a volcano",
     coverMediaKind: "concept-photo",
@@ -438,7 +438,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Private Sightseeing",
         duration: "Full day · 5–6 hrs",
         description:
-          "Discover quiet volcanic-sand bays, coastal wildlife corridors, and slow sunset sailing concepts along the Papagayo shoreline.",
+          "Discover quiet volcanic-sand bays, coastal wildlife corridors, and slow sunset sailing Signature Journeys along the Papagayo shoreline.",
         imageSrc: "https://img.b2bpic.net/free-photo/wide-angle-shot-island-cliffs-surrounded-by-water-sunset_181624-20133.jpg",
         imageAlt: "Wide angle shot of an island of cliffs surrounded by the water during sunset",
         mediaKind: "concept-photo",
@@ -450,7 +450,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "5–7 days",
         description:
-          "A multi-day concept blending coffee-farm valleys, waterfall excursions around La Fortuna, and restorative coastal stays in Guanacaste.",
+          "A multi-day Signature Journey blending coffee-farm valleys, waterfall excursions around La Fortuna, and restorative coastal stays in Guanacaste.",
         imageSrc: "https://img.b2bpic.net/free-photo/waterfall-coming-through-forest-surrounded-by-trees_181624-24077.jpg",
         imageAlt: "Waterfall coming through the forest surrounded by trees",
         mediaKind: "concept-photo",
@@ -464,7 +464,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "asia",
     regionLabel: "Asia",
     summary:
-      "Canal-side temple discovery, night-market culinary craft, and Andaman limestone seascape concepts across Bangkok and Phuket.",
+      "Canal-side temple discovery, night-market culinary craft, and Andaman limestone seascape Signature Journeys across Bangkok and Phuket.",
     coverImageSrc: "https://img.b2bpic.net/free-photo/wat-phra-that-hariphunchai-temple-lamphun-thailand_335224-853.jpg",
     coverImageAlt: "Wat Phra That Hariphunchai temple in Lamphun, Thailand.",
     coverMediaKind: "concept-photo",
@@ -514,7 +514,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "asia",
     regionLabel: "Asia",
     summary:
-      "Serene island itineraries centered on terraced rice valleys, Balinese architectural crafts, temple rituals, and coastal vistas.",
+      "Serene island Curated Travel Experiences centered on terraced rice valleys, Balinese architectural crafts, temple rituals, and coastal vistas.",
     coverImageSrc: "photo://ubud bali terraced rice fields morning mist",
     coverImageAlt: "Lush emerald rice terraces bathed in morning mist near Ubud Bali",
     coverMediaKind: "concept-photo",
@@ -550,7 +550,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "5–6 days",
         description:
-          "Pair tranquil river-valley retreats in Ubud with dramatic southern sea-cliff temples and twilight coastal dining concepts.",
+          "Pair tranquil river-valley retreats in Ubud with dramatic southern sea-cliff temples and twilight coastal dining Signature Journeys.",
         imageSrc: "photo://bali coastal cliff temple sunset ocean waves",
         imageAlt: "Dramatic coastal cliffside ocean vista in Bali at golden sunset",
         mediaKind: "concept-photo",
@@ -564,7 +564,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "asia",
     regionLabel: "Asia",
     summary:
-      "Architectural and heritage concepts pairing coastal Art Deco boulevards in Mumbai with royal sandstone palaces in Jaipur.",
+      "Architectural and heritage Curated Travel Experiences pairing coastal Art Deco boulevards in Mumbai with royal sandstone palaces in Jaipur.",
     coverImageSrc: "photo://jaipur india pink city palace courtyard architecture",
     coverImageAlt: "Warm sandstone palace courtyard and geometric arches in Jaipur India",
     coverMediaKind: "concept-photo",
@@ -600,7 +600,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Cultural Experience",
         duration: "5–6 days",
         description:
-          "A prospective multi-day journey uniting artisan textile workshops in Jaipur with coastal culinary traditions across Mumbai.",
+          "A prospective multi-day Signature Journey uniting artisan textile workshops in Jaipur with coastal culinary traditions across Mumbai.",
         imageSrc: "photo://india artisan block printing fabric textiles workshop",
         imageAlt: "Hand-carved wooden block printing textiles in natural pigment tones",
         mediaKind: "concept-photo",
@@ -614,7 +614,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "asia",
     regionLabel: "Asia",
     summary:
-      "Refined urban concepts linking Joseon-era wooden palaces, hillside hanok villages, tea houses, and contemporary Seoul design.",
+      "Refined urban Curated Travel Experiences linking Joseon-era wooden palaces, hillside hanok villages, tea houses, and contemporary Seoul design.",
     coverImageSrc: "photo://seoul south korea traditional hanok rooftops morning",
     coverImageAlt: "Curved tiled rooftops of traditional hanok homes in Seoul South Korea",
     coverMediaKind: "concept-photo",
@@ -652,7 +652,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "central-america-mexico",
     regionLabel: "Central America & Mexico",
     summary:
-      "Dual-landscape itineraries pairing turquoise reef lagoons off Ambergris Caye with rainforest river valleys near San Ignacio.",
+      "Curated dual-landscape itineraries pairing turquoise reef lagoons off Ambergris Caye with rainforest river valleys near San Ignacio.",
     coverImageSrc: "photo://belize barrier reef turquoise lagoon aerial island",
     coverImageAlt: "Crystal-clear turquoise lagoon and reef waters near San Pedro Belize",
     coverMediaKind: "concept-photo",
@@ -688,7 +688,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         category: "Multi-Day Itinerary",
         duration: "5–6 days",
         description:
-          "An illustrative land-and-sea concept moving from inland eco-lodges and cave tubing to breezy waterfront life in San Pedro.",
+          "A Signature Journey moving from inland eco-lodges and cave tubing to breezy waterfront life in San Pedro.",
         imageSrc: "photo://tropical river jungle canopy sunrise mist belize",
         imageAlt: "Misty sunrise over a calm jungle river valley in Belize",
         mediaKind: "concept-photo",
@@ -702,7 +702,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "central-america-mexico",
     regionLabel: "Central America & Mexico",
     summary:
-      "Strategic crossroads concepts showcasing historic Casco Viejo plazas, engineering heritage at the canal, and urban rainforest parks.",
+      "Strategic crossroads Signature Journeys showcasing historic Casco Viejo plazas, engineering heritage at the canal, and urban rainforest parks.",
     coverImageSrc: "photo://casco viejo panama city colonial architecture sunset",
     coverImageAlt: "Restored colonial facades and sunlit balconies in Casco Viejo Panama City",
     coverMediaKind: "concept-photo",
@@ -740,7 +740,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "caribbean",
     regionLabel: "Caribbean",
     summary:
-      "Illustrative island pairings blending colonial stone heritage in Santo Domingo with calm turquoise shores and palm groves in Punta Cana.",
+      "Curated island pairings blending colonial stone heritage in Santo Domingo with calm turquoise shores and palm groves in Punta Cana.",
     coverImageSrc: "photo://santo domingo colonial zone historic stone street",
     coverImageAlt: "Historic limestone architecture and sunlit plaza in Santo Domingo",
     coverMediaKind: "concept-photo",
@@ -774,7 +774,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
         title: "Cacao Estates & Coastal Table",
         hub: "Punta Cana & Santo Domingo",
         category: "Culinary Discovery",
-        duration: "4–5 days",
+        duration: "4–5 days (Subject to availability)",
         description:
           "Connect inland organic cacao fincas and heritage music districts with seaside dining along the Dominican Republic's eastern coast.",
         imageSrc: "photo://tropical cacao farm beans rustic table caribbean",
@@ -828,7 +828,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "caribbean",
     regionLabel: "Caribbean",
     summary:
-      "Relaxed north-coast concepts uniting emerald river rafting, spice-forward island kitchens, and historic hilltop estates.",
+      "Relaxed north-coast Signature Journeys uniting emerald river rafting, spice-forward island kitchens, and historic hilltop estates.",
     coverImageSrc: "photo://jamaica montego bay calm turquoise bay tropical hills",
     coverImageAlt: "Lush green hills curving around a calm turquoise bay in Montego Bay Jamaica",
     coverMediaKind: "concept-photo",
@@ -866,7 +866,7 @@ export const GLOBAL_ROUTES: DestinationRoute[] = [
     region: "caribbean",
     regionLabel: "Caribbean",
     summary:
-      "Breezy maritime concepts centered on pastel colonial streets, limestone staircases, crystal sandbars, and island culinary craft.",
+      "Breezy maritime Curated Travel Experiences centered on pastel colonial streets, limestone staircases, crystal sandbars, and island culinary craft.",
     coverImageSrc: "photo://nassau bahamas pastel colonial street palm trees",
     coverImageAlt: "Sunlit pastel colonial buildings and swaying palms in Nassau Bahamas",
     coverMediaKind: "concept-photo",

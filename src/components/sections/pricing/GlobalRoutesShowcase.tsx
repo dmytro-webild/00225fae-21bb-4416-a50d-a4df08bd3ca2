@@ -23,7 +23,7 @@ const EASE: [number, number, number, number] = [0.25, 1, 0.5, 1];
 const INITIAL_VISIBLE = 6;
 
 function mediaBadgeLabel(kind: MediaKind): string {
-  return kind === "ai-illustration" ? "AI Illustration · Concept" : "Illustrative Concept";
+  return kind === "ai-illustration" ? "AI Illustration · Signature Journey" : "Illustrative Signature Journey";
 }
 
 function shortDuration(duration: string): string {
@@ -150,13 +150,13 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
             className="mx-auto mt-6 flex max-w-[46rem] flex-col items-center gap-4 text-center"
           >
             <p className="text-balance text-[length:var(--text-body-lg)] leading-[1.55] text-secondary-foreground">
-              A prospective international partnership portfolio spanning 18 destinations and{" "}
-              {TOTAL_CONCEPTS_COUNT} illustrative tour concepts designed for independent local operators.
+              A distinguished international partnership portfolio spanning 18 destinations and{" "}
+              {TOTAL_CONCEPTS_COUNT} curated travel experiences designed for independent local operators.
             </p>
             <p className="inline-flex flex-wrap items-center justify-center gap-2 text-[length:var(--text-label)] uppercase tracking-[0.14em] text-muted-foreground">
               <Sparkles className="size-3.5 shrink-0" aria-hidden="true" />
               <span>
-                Prospective concepts subject to supplier qualification · Illustrations and photography do not represent active tours
+                Signature journeys subject to supplier qualification · Illustrations and photography do not represent active tours
               </span>
             </p>
           </motion.div>
@@ -175,7 +175,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
               </dd>
             </div>
             <div className="flex flex-col gap-1 border-r border-t border-secondary-foreground/15 px-3 pt-4 pb-1 sm:border-t-0 sm:py-0">
-              <dt className="text-[0.6875rem] uppercase tracking-[0.18em] text-muted-foreground">Tour Concepts</dt>
+              <dt className="text-[0.6875rem] uppercase tracking-[0.18em] text-muted-foreground">Curated Experiences</dt>
               <dd className="font-[family-name:var(--font-heading)] text-[length:var(--text-h2)] leading-none tabular-nums">
                 {TOTAL_CONCEPTS_COUNT}
               </dd>
@@ -183,7 +183,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
             <div className="flex flex-col gap-1 border-t border-secondary-foreground/15 px-3 pt-4 pb-1 sm:border-t-0 sm:py-0">
               <dt className="text-[0.6875rem] uppercase tracking-[0.18em] text-muted-foreground">Status</dt>
               <dd className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.15]">
-                Prospective
+                Available for Partnership
               </dd>
             </div>
           </dl>
@@ -276,7 +276,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
               Showing {visibleRoutes.length} of {filteredRoutes.length} destination
               {filteredRoutes.length === 1 ? "" : "s"}
             </p>
-            <p>Select any destination to view its full illustrative tour concepts</p>
+            <p>Select any destination to view its full curated travel experiences</p>
           </div>
 
           <div className="mt-8 grid grid-cols-1 gap-[var(--gap)] md:grid-cols-2 lg:grid-cols-3">
@@ -312,7 +312,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                   <div className="flex flex-1 flex-col p-5 sm:p-6">
                     <div className="flex items-center justify-between gap-3 text-[0.6875rem] font-semibold uppercase tracking-[0.16em] text-muted-foreground">
                       <span>{route.regionLabel}</span>
-                      <span className="tabular-nums">{route.concepts.length} concepts</span>
+                      <span className="tabular-nums">{route.concepts.length} experiences</span>
                     </div>
 
                     <button
@@ -357,7 +357,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                         onClick={() => setDetailRouteId(route.id)}
                         className="btn-link cursor-pointer"
                       >
-                        View Concepts
+                        View Experiences
                       </button>
                       <button
                         type="button"
@@ -405,10 +405,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
           )}
 
           <p className="mx-auto mt-10 max-w-[48rem] text-center text-[length:var(--text-small)] leading-[1.6] text-muted-foreground">
-            All destinations and tour experiences presented here are prospective concepts for trade
-            partnership exploration. LocalPassport does not offer consumer bookings, confirmed
-            pricing, or active operated departures on this site; every itinerary requires independent
-            supplier qualification and mutual agreement.
+            All destinations and travel experiences presented here are curated concepts for trade partnership exploration. LocalPassport does not offer consumer bookings, confirmed pricing, or active operated departures on this site; every itinerary requires independent supplier qualification and mutual agreement.
           </p>
         </div>
       </div>
@@ -439,7 +436,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                   <div className="flex shrink-0 items-start justify-between gap-4 border-b border-foreground/15 px-[var(--gutter)] py-5">
                     <div className="min-w-0">
                       <p className="text-[0.6875rem] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-                        {detailRoute.regionLabel} · {detailRoute.concepts.length} Illustrative Concepts
+                        {detailRoute.regionLabel} · {detailRoute.concepts.length} Curated Experiences
                       </p>
                       <h2
                         id="route-detail-title"
@@ -456,7 +453,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                     <button
                       type="button"
                       onClick={() => setDetailRouteId(null)}
-                      aria-label="Close destination concepts"
+                      aria-label="Close destination experiences"
                       className="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-foreground/30 text-foreground transition-colors duration-300 hover:border-foreground hover:bg-foreground hover:text-background"
                     >
                       <X className="size-4" aria-hidden="true" />
@@ -475,9 +472,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                     <div className="mt-5 flex items-start gap-3 border border-foreground/20 bg-secondary/60 px-4 py-3 text-[0.8125rem] leading-[1.5] text-foreground/85">
                       <Sparkles className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                       <p>
-                        Prospective concept showcase — imagery clearly marks AI illustrations versus
-                        illustrative destination photography. Indicative durations are conceptual only
-                        and subject to independent supplier qualification.
+                        Signature journey showcase — imagery clearly marks AI illustrations versus illustrative destination photography. Indicative durations are conceptual only and subject to independent supplier qualification.
                       </p>
                     </div>
 
@@ -532,7 +527,7 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                                 onClick={() => handleInquire(detailRoute, concept)}
                                 className="btn-link cursor-pointer"
                               >
-                                Inquire about this concept
+                                Inquire about this experience
                               </button>
                             </div>
                           </div>

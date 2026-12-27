@@ -26,14 +26,14 @@ const EASE: [number, number, number, number] = [0.25, 1, 0.5, 1];
 const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
 
 const AboutArchCurve = ({
-  title = "Three reasons to stay",
-  label = "A place to return to, year after year",
-  placeTitle = "By the sea",
-  description = "A small house on the Ribera, two minutes from the beach and the lanes of old Sitges, with Barcelona forty minutes up the coast.",
-  note = "A house, not a hotel",
+  title = "Three Pillars of Our Signature Journeys",
+  label = "A sanctuary to revisit, season after season",
+  placeTitle = "Coastal Elegance",
+  description = "A refined residence on the Ribera, situated moments from the shoreline and the historic lanes of old Sitges, with Barcelona forty minutes up the coast.",
+  note = "A Private Residence, Beyond the Standard Hotel",
   items = [
     { imageSrc: px(9500327), imageAlt: "Bay with white houses and boats" },
-    { imageSrc: px(31711941), imageAlt: "White terraces above the sea" },
+    { imageSrc: px(31711941), imageAlt: "White terraces overlooking the sea" },
   ],
   className,
 }: AboutArchCurveProps) => {
@@ -143,7 +143,7 @@ const AboutArchCurve = ({
           <div className="mt-6 flex items-center gap-6">
             <button
               type="button"
-              aria-label="Previous photo"
+              aria-label="Previous image"
               onClick={() => go(-1)}
               className="flex h-10 w-10 items-center justify-center rounded-full border border-current/40 transition-colors duration-300 hover:border-current"
             >
@@ -166,7 +166,7 @@ const AboutArchCurve = ({
             </div>
             <button
               type="button"
-              aria-label="Next photo"
+              aria-label="Next image"
               onClick={() => go(1)}
               className="flex h-10 w-10 items-center justify-center rounded-full border border-current/40 transition-colors duration-300 hover:border-current"
             >
