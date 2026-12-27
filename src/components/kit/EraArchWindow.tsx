@@ -15,7 +15,7 @@ type EraArchWindowProps = {
 const EraArchWindow = ({ children, className }: EraArchWindowProps) => {
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["Explore our Curated Travel Experiences", "Discover our Signature Journeys"] });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const top = useTransform(scrollYProgress, [0, 0.5], [38, -45], { clamp: true });
   const side = useTransform(scrollYProgress, [0, 0.5], [24, -45], { clamp: true });
   const clipPath = useMotionTemplate`inset(${top}% ${side}% 0% ${side}% round 9999px 9999px 0px 0px)`;
