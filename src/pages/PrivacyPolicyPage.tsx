@@ -11,20 +11,20 @@ const EASE: [number, number, number, number] = [0.25, 1, 0.5, 1];
 
 const POLICY_SECTIONS: PolicySection[] = [
   {
-    heading: "Information Collection",
-    body: "We may collect your name, email, telephone number, company details, tour offerings, wholesale pricing, business qualifications and correspondence. We may also obtain professional contact information from public business sources. Our hosting providers may collect technical website usage information.",
+    heading: "Data Governance and Privacy",
+    body: "We collect your name, email, telephone number, company details, tour offerings, wholesale pricing, business qualifications, and correspondence. We may also obtain professional contact information from public business sources. Our hosting providers may collect technical website usage information. Availability of services is subject to confirmation.",
   },
   {
-    heading: "Use of Information",
-    body: "We use information to respond to inquiries, evaluate suppliers, develop travel partnerships, review pricing, prepare prospective travel packages and maintain business records. Submitting an inquiry does not establish a contract or reservation.",
+    heading: "Utilization of Information",
+    body: "We utilize information to respond to inquiries, evaluate suppliers, cultivate travel partnerships, review pricing, prepare prospective Signature Journeys, and maintain business records. Submitting an inquiry does not establish a contract or reservation; all Curated Travel Experiences remain subject to availability.",
   },
   {
-    heading: "Confidentiality",
-    body: "Wholesale pricing, commercial terms and supplier documents are intended for internal business review. We do not sell personal information. Confidential supplier information and commercial media will not be publicly used without appropriate authorization.",
+    heading: "Confidentiality Standards",
+    body: "Wholesale pricing, commercial terms, and supplier documents are intended for internal business review. We do not sell personal information. Confidential supplier information and commercial media will not be publicly used without appropriate authorization.",
   },
   {
-    heading: "Third-Party Services",
-    body: "We may use Webild, Google, Jotform and other technology providers for hosting, communications, inquiry processing, data storage and AI-assisted administration.",
+    heading: "Third-Party Service Providers",
+    body: "We may utilize Webild, Google, Jotform, and other technology providers for hosting, communications, inquiry processing, data storage, and AI-assisted administration to facilitate our Curated Travel Experiences.",
   },
   {
     heading: "Cookies",
@@ -35,20 +35,20 @@ const POLICY_SECTIONS: PolicySection[] = [
     body: "Information may be processed in the United States or other countries where our service providers operate, subject to applicable privacy requirements.",
   },
   {
-    heading: "Security and Retention",
-    body: "We aim to safeguard information and retain it only as necessary for legitimate business purposes and legal obligations. Please do not submit passwords, payment details, passports or sensitive customer records through our public forms.",
+    heading: "Security and Data Retention",
+    body: "We aim to safeguard information and retain it only as necessary for legitimate business purposes and legal obligations. Please do not submit passwords, payment details, passports, or sensitive customer records through our public forms. Availability of secure transmission is subject to standard network protocols.",
   },
   {
-    heading: "Privacy Rights",
-    body: "Subject to applicable law, you may request access, correction, deletion or restriction of your personal information, withdraw consent, object to processing or discontinue promotional communications.",
+    heading: "Privacy Rights and Disclosures",
+    body: "Subject to applicable law, you may request access, correction, deletion, or restriction of your personal information, withdraw consent, object to processing, or discontinue promotional communications regarding our Signature Journeys.",
   },
   {
     heading: "Children’s Privacy",
     body: "Our website is intended for adults and travel industry professionals. We do not knowingly collect children’s personal information.",
   },
   {
-    heading: "Policy Updates",
-    body: "We may revise this policy as our business and legal obligations evolve.",
+    heading: "Policy Revisions",
+    body: "We may revise this policy as our business and legal obligations evolve to ensure the integrity of our Curated Travel Experiences.",
   },
 ];
 
@@ -74,7 +74,7 @@ export default function PrivacyPolicyPage() {
               Effective Date: December 27, 2026
             </p>
             <p className="text-balance text-[length:var(--text-body-lg)] leading-[1.6] text-foreground">
-              LocalPassport is a developing international travel brokerage and supplier partnership network operated by Central Video Development LLC, based in South Florida, USA.
+              LocalPassport is a premier international travel brokerage and supplier partnership network operated by Central Video Development LLC, based in South Florida, USA.
             </p>
           </motion.div>
 

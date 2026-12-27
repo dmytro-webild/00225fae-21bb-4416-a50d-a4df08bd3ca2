@@ -59,10 +59,10 @@ export default function Layout() {
           ]}
           columns={[
             {
-              title: "Platform",
+              title: "Ecosystem",
               links: [
                 {
-                  text: "Overview",
+                  text: "Curated Travel Experiences",
                   href: sectionHref("hero")
                 },
                 {
@@ -70,7 +70,7 @@ export default function Layout() {
                   href: sectionHref("about")
                 },
                 {
-                  text: "Global Routes",
+                  text: "Signature Journeys",
                   href: sectionHref("pricing")
                 }
               ]
@@ -79,15 +79,15 @@ export default function Layout() {
               title: "Partners",
               links: [
                 {
-                  text: "Partner Network",
+                  text: "Global Alliance",
                   href: sectionHref("services")
                 },
                 {
-                  text: "Qualifications FAQ",
+                  text: "Accreditation FAQ",
                   href: sectionHref("faq-plus-accordion")
                 },
                 {
-                  text: "Introduce Business",
+                  text: "Propose Partnership",
                   href: sectionHref("contact-plum-form")
                 }
               ]
@@ -110,7 +110,7 @@ export default function Layout() {
               ]
             }
           ]}
-          legal="© 2026 LocalPassport · Central Video Development LLC. All concepts under development."
+          legal="© 2026 LocalPassport · Central Video Development LLC. All Signature Journeys currently in development. Subject to availability."
           toTopText="Back to top"
         />
       </footer>

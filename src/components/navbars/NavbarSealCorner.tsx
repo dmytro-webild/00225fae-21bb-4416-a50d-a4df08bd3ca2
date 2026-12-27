@@ -25,7 +25,7 @@ const NavbarSealCorner = ({
   brandHref = "#",
   logoSrc,
   navItems = [],
-  cta = { text: "Book a stay", href: "#contact" },
+  cta = { text: "Reserve a Signature Journey", href: "#contact" },
   menuText = "Menu",
   closeText = "Close",
   delay = 2.2,

@@ -22,9 +22,9 @@ type FooterPlumPhoneProps = {
 };
 
 const defaultColumns: FooterColumn[] = [
-  { title: "Stay", links: [{ text: "Rooms", href: "#rooms" }, { text: "Spa", href: "#spa" }, { text: "Restaurant", href: "#restaurant" }] },
-  { title: "Visit", links: [{ text: "Getting here", href: "#contact" }, { text: "Gift cards", href: "#contact" }] },
-  { title: "Follow", links: [{ text: "Instagram", href: "#" }, { text: "Newsletter", href: "#" }] },
+  { title: "Reside", links: [{ text: "Signature Suites", href: "#rooms" }, { text: "Wellness Sanctuary", href: "#spa" }, { text: "Culinary Atelier", href: "#restaurant" }] },
+  { title: "Discover", links: [{ text: "Arrival Logistics", href: "#contact" }, { text: "Curated Gift Collections", href: "#contact" }] },
+  { title: "Connect", links: [{ text: "Visual Journal", href: "#" }, { text: "The Journal", href: "#" }] },
 ];
 
 const EASE_OUT: [number, number, number, number] = [0.25, 1, 0.5, 1];
@@ -37,7 +37,7 @@ const FooterPlumPhone = ({
   legal = "Villa Solenne. All rights reserved.",
   brand = "Villa Solenne",
   logoSrc,
-  toTopText = "To top",
+  toTopText = "Ascend",
   ariaLabel,
   className,
 }: FooterPlumPhoneProps) => {

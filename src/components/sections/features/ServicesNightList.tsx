@@ -14,11 +14,11 @@ type ServicesNightListProps = {
 };
 
 const DEFAULT_ITEMS: Service[] = [
-  { title: "Swimming pool", description: "A long pool between the villas, lit from below after dark and open until late." },
-  { title: "Spa and sauna", description: "A warm stone spa with a sauna, a steam room and rituals booked from your room." },
-  { title: "Garden restaurant", description: "Dinner under the pergola, with fish from the morning market and local wine." },
-  { title: "Rooftop terrace", description: "A quiet roof above the town for a last drink with the sea in front of you." },
-  { title: "Private parking", description: "Covered spaces by the gate, so the car stays out of sight for the whole stay." },
+  { title: "Infinity Pool", description: "A signature pool nestled between the villas, elegantly illuminated at twilight and available for late-evening leisure." },
+  { title: "Wellness Sanctuary", description: "A curated stone spa featuring a sauna, steam room, and bespoke rituals arranged directly from your suite." },
+  { title: "Garden Gastronomy", description: "An exquisite dining experience beneath the pergola, showcasing the morning’s fresh catch paired with fine local vintages." },
+  { title: "Panoramic Rooftop Terrace", description: "A secluded vantage point above the town, perfect for a final evening libation overlooking the sea." },
+  { title: "Private Valet Parking", description: "Discreet, covered parking facilities located by the entrance, ensuring your vehicle remains secure throughout your stay." },
 ];
 
 const STEP_MS = 5000;
@@ -48,7 +48,7 @@ const Ring = ({ text, href }: { text: string; href: string }) => (
 const ServicesNightList = ({
   items = DEFAULT_ITEMS,
   imageSrc = "https://images.pexels.com/photos/28054874/pexels-photo-28054874.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "Villa pool at dusk",
+  imageAlt = "Villa pool at twilight",
   cta,
   ariaLabel,
 }: ServicesNightListProps) => {

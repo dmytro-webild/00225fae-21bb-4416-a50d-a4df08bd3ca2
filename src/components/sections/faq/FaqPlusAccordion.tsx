@@ -27,14 +27,14 @@ const Hairline = ({ progress, range, reduce, className }: { progress: MotionValu
 };
 
 const FaqPlusAccordion = ({
-  title = "Good to know",
-  script = "Questions",
+  title = "Essential Information",
+  script = "Inquiries",
   items = [
-    { title: "What time is check in?", description: "Rooms are ready from 3 pm. Arrive earlier and we keep your bags while you swim." },
-    { title: "Is breakfast included?", description: "Yes, every stay includes breakfast in the garden from 8 to 11." },
-    { title: "Can we bring children?", description: "Children over twelve are welcome. The house is kept quiet for rest." },
+    { title: "What are the check-in protocols?", description: "Accommodations are prepared for your arrival from 3 pm. Should you arrive earlier, we are pleased to secure your luggage while you enjoy our Curated Travel Experiences." },
+    { title: "Is breakfast included in our Signature Journeys?", description: "Indeed, every stay includes a refined breakfast in the garden, served from 8 to 11. Subject to availability." },
+    { title: "Are children permitted?", description: "Guests over the age of twelve are welcome. The residence is maintained as a sanctuary for rest." },
   ],
-  cta = { text: "Still have a question", href: "#contact" },
+  cta = { text: "Should you require further assistance", href: "#contact" },
   ariaLabel,
   className,
 }: FaqPlusAccordionProps) => {

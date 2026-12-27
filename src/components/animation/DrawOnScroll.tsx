@@ -19,7 +19,7 @@ const DrawOnScroll = ({ d, viewBox, className = "", strokeWidth = 2, scrub = tru
   const ref = useRef<HTMLDivElement>(null);
   const reduce = useReducedMotion();
   const paths = Array.isArray(d) ? d : [d];
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.8", "end 0.3"] });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["Commence 0.8", "Conclude 0.3"] });
   const opacity = useTransform(scrollYProgress, [0, 0.02], [0, 1]);
   const [, , width = 1, height = 1] = viewBox.split(/[\s,]+/).map(Number);
   const line = height / width < 0.05;
