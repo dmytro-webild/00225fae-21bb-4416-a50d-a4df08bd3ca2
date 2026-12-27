@@ -54,8 +54,11 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
   }, []);
 
   const destinationOptions = useMemo(() => {
-    if (activeRegion === "all") return GLOBAL_ROUTES;
-    return GLOBAL_ROUTES.filter((r) => r.region === activeRegion);
+    return [...GLOBAL_ROUTES].sort((a, b) => a.country.localeCompare(b.country));
+  }, []);
+
+  const activeRegionLabel = useMemo(() => {
+    return REGIONS.find((r) => r.id === activeRegion)?.label ?? "All Regions";
   }, [activeRegion]);
 
   const filteredRoutes = useMemo(() => {
@@ -69,6 +72,14 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
   const isFiltering = activeRegion !== "all" || selectedDestinationId !== "all";
   const visibleRoutes = isFiltering || expandedAll ? filteredRoutes : filteredRoutes.slice(0, INITIAL_VISIBLE);
   const remainingCount = Math.max(0, filteredRoutes.length - visibleRoutes.length);
+  const destinationSelectValue =
+    selectedDestinationId !== "all"
+      ? selectedDestinationId
+      : activeRegion !== "all"
+        ? "__region__"
+        : expandedAll
+          ? "all"
+          : "";
 
   const detailIndex = useMemo(
     () => (detailRouteId ? GLOBAL_ROUTES.findIndex((r) => r.id === detailRouteId) : -1),
@@ -81,11 +92,27 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
   const handleRegionChange = (region: RegionId) => {
     setActiveRegion(region);
     setSelectedDestinationId("all");
+    if (region === "all") {
+      setExpandedAll(true);
+    }
+  };
+
+  const handleDestinationChange = (value: string) => {
+    if (value === "all") {
+      setActiveRegion("all");
+      setSelectedDestinationId("all");
+      setExpandedAll(true);
+      return;
+    }
+    if (!value || value === "__region__") return;
+    setActiveRegion("all");
+    setSelectedDestinationId(value);
   };
 
   const handleResetFilters = () => {
     setActiveRegion("all");
     setSelectedDestinationId("all");
+    setExpandedAll(false);
   };
 
   const handleInquire = (route: DestinationRoute, concept?: TourConcept) => {
@@ -200,10 +227,20 @@ export default function GlobalRoutesShowcase({ onSelectInquiry }: GlobalRoutesSh
                   Jump to Destination
                 </span>
                 <select
-                  value={selectedDestinationId}
-                  onChange={(e) => setSelectedDestinationId(e.target.value)}
+                  value={destinationSelectValue}
+                  onChange={(e) => handleDestinationChange(e.target.value)}
                   className="cursor-pointer border-0 border-b border-secondary-foreground/40 bg-transparent py-2 pr-6 text-[length:var(--text-small)] text-secondary-foreground outline-none transition-colors duration-300 focus:border-secondary-foreground"
                 >
+                  {destinationSelectValue === "" && (
+                    <option value="" disabled hidden className="bg-secondary text-secondary-foreground">
+                      Choose a destination ({destinationOptions.length})
+                    </option>
+                  )}
+                  {destinationSelectValue === "__region__" && (
+                    <option value="__region__" disabled hidden className="bg-secondary text-secondary-foreground">
+                      {activeRegionLabel} ({regionCounts[activeRegion]})
+                    </option>
+                  )}
                   <option value="all" className="bg-secondary text-secondary-foreground">
                     All destinations ({destinationOptions.length})
                   </option>
