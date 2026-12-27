@@ -20,7 +20,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterPlumPhone
           brand="LocalPassport"
-          phone="+1 (415) 890-2341"
+          phone="+1 305-780-9877"
           email="juicerproducer@gmail.com"
           address={[
             "100 Montgomery St, Suite 1200",
@@ -64,6 +64,10 @@ export default function Layout() {
             {
               title: "Contact",
               links: [
+                {
+                  text: "+1 305-780-9877",
+                  href: "tel:+13057809877"
+                },
                 {
                   text: "Email Support",
                   href: "mailto:juicerproducer@gmail.com"
