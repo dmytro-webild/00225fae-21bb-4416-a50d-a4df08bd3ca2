@@ -23,8 +23,8 @@ export default function Layout() {
           phone="+1 305-780-9877"
           email="juicerproducer@gmail.com"
           address={[
-            "100 Montgomery St, Suite 1200",
-            "San Francisco, CA 94104"
+            "725 NW 100th Terrace",
+            "Plantation, FL 33324 USA"
           ]}
           columns={[
             {
