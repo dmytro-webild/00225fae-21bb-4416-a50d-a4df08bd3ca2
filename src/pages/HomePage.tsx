@@ -193,6 +193,18 @@ export default function HomePage() {
             "General Enquiry"
           ]}
           submitText="Request Access"
+          details={[
+            {
+              label: "Phone",
+              value: "+1 305-780-9877",
+              href: "tel:+13057809877"
+            },
+            {
+              label: "Email",
+              value: "juicerproducer@gmail.com",
+              href: "mailto:juicerproducer@gmail.com"
+            }
+          ]}
           labels={{
             name: "Your Name",
             email: "Email Address",

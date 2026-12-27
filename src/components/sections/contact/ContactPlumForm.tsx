@@ -10,7 +10,7 @@ import { useSiteForm } from "@/components/kit/submitForm";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Detail = { label: string; value: string };
+type Detail = { label: string; value: string; href?: string };
 
 type FormLabels = { name?: string; email?: string; enquiry?: string; message?: string; sending?: string; sent?: string; thanks?: string; error?: string };
 
@@ -110,7 +110,15 @@ const ContactPlumForm = ({
               {details.map((detail, i) => (
                 <div key={i} className="flex flex-col gap-1.5">
                   <dt className="text-[length:var(--text-label)] font-semibold uppercase tracking-[var(--label-tracking)] text-secondary-foreground/75">{detail.label}</dt>
-                  <dd className="text-[length:var(--text-body)] leading-[1.5] [overflow-wrap:anywhere]">{detail.value}</dd>
+                  <dd className="text-[length:var(--text-body)] leading-[1.5] [overflow-wrap:anywhere]">
+                    {detail.href ? (
+                      <a href={detail.href} className="btn-link normal-case tracking-normal font-normal text-[length:var(--text-body)] font-sans [font-stretch:112%]">
+                        {detail.value}
+                      </a>
+                    ) : (
+                      detail.value
+                    )}
+                  </dd>
                 </div>
               ))}
             </motion.dl>
