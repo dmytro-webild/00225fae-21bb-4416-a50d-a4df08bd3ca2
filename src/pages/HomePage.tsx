@@ -1,11 +1,29 @@
+import { useState } from "react";
+import { useLenis } from "lenis/react";
 import HeroArchPoster from "@/components/sections/hero/HeroArchPoster";
 import AboutArchCurve from "@/components/sections/about/AboutArchCurve";
-import PricingFramedSlider from "@/components/sections/pricing/PricingFramedSlider";
+import GlobalRoutesShowcase from "@/components/sections/pricing/GlobalRoutesShowcase";
 import ServicesNightList from "@/components/sections/features/ServicesNightList";
 import FaqPlusAccordion from "@/components/sections/faq/FaqPlusAccordion";
 import ContactPlumForm from "@/components/sections/contact/ContactPlumForm";
 
 export default function HomePage() {
+  const [selectedDestination, setSelectedDestination] = useState("");
+  const lenis = useLenis();
+
+  const handleSelectInquiry = (destinationLabel: string) => {
+    setSelectedDestination(destinationLabel);
+    window.setTimeout(() => {
+      const target = document.getElementById("contact-plum-form");
+      if (!target) return;
+      if (lenis) {
+        lenis.scrollTo(target, { duration: 1.0 });
+      } else {
+        target.scrollIntoView({ behavior: "smooth" });
+      }
+    }, 60);
+  };
+
   return (
     <>
       <div id="hero" data-webild-section="HeroArchPoster" data-webild-section-id="HeroArchPoster-1" data-section="hero" className="contents" data-scene>
@@ -48,79 +66,8 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="pricing" data-webild-section="PricingFramedSlider" data-webild-section-id="PricingFramedSlider-1" data-section="pricing">
-        <PricingFramedSlider
-          title="Global Routes"
-          script="explore"
-          items={[
-            {
-              name: "Historic Kyoto",
-              price: "Custom",
-              period: "per route",
-              description: "Temple districts and traditional lanes through private guided visits.",
-              specs: [
-                {
-                  label: "Duration",
-                  value: "Half or full"
-                },
-                {
-                  label: "Access",
-                  value: "Private"
-                }
-              ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N1Z5N1rbH71PlI8fFvzA8ZRHAT/site/67273f3b-1c74-4920-9943-a10bfc6b44fe.webp",
-              imageAlt: "AI illustration of a traditional Kyoto street",
-              cta: {
-                text: "Inquire now",
-                href: "#contact-plum-form"
-              }
-            },
-            {
-              name: "Marrakech Tour",
-              price: "Custom",
-              period: "per route",
-              description: "Explore layered heritage and local traditions with expert guidance.",
-              specs: [
-                {
-                  label: "Duration",
-                  value: "Full day"
-                },
-                {
-                  label: "Access",
-                  value: "Private"
-                }
-              ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N1Z5N1rbH71PlI8fFvzA8ZRHAT/site/e3f45d3c-2b05-43d9-8430-55e24ff94b5b.webp",
-              imageAlt: "AI illustration of a traditional Marrakech medina lane",
-              cta: {
-                text: "Inquire now",
-                href: "#contact-plum-form"
-              }
-            },
-            {
-              name: "Hanoi Local Eyes",
-              price: "Custom",
-              period: "per route",
-              description: "Private guided visits designed with independent local expertise.",
-              specs: [
-                {
-                  label: "Duration",
-                  value: "Half day"
-                },
-                {
-                  label: "Access",
-                  value: "Private"
-                }
-              ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N1Z5N1rbH71PlI8fFvzA8ZRHAT/site/3278163e-6cbe-40c5-8404-f16cce646175.webp",
-              imageAlt: "AI illustration of Hanoi's Hoan Kiem Lake and red bridge",
-              cta: {
-                text: "Inquire now",
-                href: "#contact-plum-form"
-              }
-            }
-          ]}
-        />
+      <div id="pricing" data-webild-section="GlobalRoutesShowcase" data-webild-section-id="PricingFramedSlider-1" data-section="pricing">
+        <GlobalRoutesShowcase onSelectInquiry={handleSelectInquiry} />
       </div>
 
       <div id="services" data-webild-section="ServicesNightList" data-webild-section-id="ServicesNightList-1" data-section="services" data-scene>
@@ -193,6 +140,8 @@ export default function HomePage() {
             "General Enquiry"
           ]}
           submitText="Request Access"
+          selectedDestination={selectedDestination}
+          onClearDestination={() => setSelectedDestination("")}
           details={[
             {
               label: "Phone",
