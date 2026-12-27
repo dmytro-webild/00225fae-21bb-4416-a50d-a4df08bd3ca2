@@ -1,16 +1,47 @@
-import { Outlet } from "react-router-dom";
+import { useEffect } from "react";
+import { Outlet, useLocation } from "react-router-dom";
+import { useLenis } from "lenis/react";
 import NavbarSealCorner from "@/components/navbars/NavbarSealCorner";
 import FooterPlumPhone from "@/components/sections/footer/FooterPlumPhone";
 
 export default function Layout() {
+  const { pathname, hash } = useLocation();
+  const lenis = useLenis();
+  const isHome = pathname === "/";
+  const sectionHref = (id: string) => (isHome ? `#${id}` : `/#${id}`);
+
+  useEffect(() => {
+    if (hash) {
+      const targetId = hash.slice(1);
+      const timer = window.setTimeout(() => {
+        const el = document.getElementById(targetId);
+        if (!el) return;
+        if (lenis) {
+          lenis.scrollTo(el, { immediate: true });
+        } else {
+          el.scrollIntoView({ behavior: "auto" });
+        }
+      }, 60);
+      return () => window.clearTimeout(timer);
+    }
+
+    if (lenis) {
+      lenis.scrollTo(0, { immediate: true });
+    } else {
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+  }, [pathname, hash, lenis]);
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="solid" data-card="frame" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarSealCorner
           brand="LocalPassport"
+          brandHref={isHome ? "#" : "/"}
+          delay={isHome ? 2.2 : 0}
           cta={{
             text: "Partner with us",
-            href: "#contact-plum-form"
+            href: sectionHref("contact-plum-form")
           }}
         />
       </header>
@@ -32,15 +63,15 @@ export default function Layout() {
               links: [
                 {
                   text: "Overview",
-                  href: "#hero"
+                  href: sectionHref("hero")
                 },
                 {
                   text: "About Us",
-                  href: "#about"
+                  href: sectionHref("about")
                 },
                 {
                   text: "Experiences",
-                  href: "#pricing"
+                  href: sectionHref("pricing")
                 }
               ]
             },
@@ -49,15 +80,15 @@ export default function Layout() {
               links: [
                 {
                   text: "Partner Network",
-                  href: "#services"
+                  href: sectionHref("services")
                 },
                 {
                   text: "Qualifications FAQ",
-                  href: "#faq-plus-accordion"
+                  href: sectionHref("faq-plus-accordion")
                 },
                 {
                   text: "Introduce Business",
-                  href: "#contact-plum-form"
+                  href: sectionHref("contact-plum-form")
                 }
               ]
             },
@@ -74,7 +105,7 @@ export default function Layout() {
                 },
                 {
                   text: "Privacy Policy",
-                  href: "#"
+                  href: "/privacy-policy"
                 }
               ]
             }
