@@ -70,7 +70,7 @@ export default function Layout() {
                   href: sectionHref("about")
                 },
                 {
-                  text: "Experiences",
+                  text: "Global Routes",
                   href: sectionHref("pricing")
                 }
               ]
@@ -110,7 +110,7 @@ export default function Layout() {
               ]
             }
           ]}
-          legal="© 2026 LocalPassport. All concepts under development."
+          legal="© 2026 LocalPassport · Central Video Development LLC. All concepts under development."
           toTopText="Back to top"
         />
       </footer>
